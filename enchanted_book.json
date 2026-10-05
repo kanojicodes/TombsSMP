@@ -1,0 +1,15 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "minecraft:item/enchanted_book"
+  },
+  "overrides": [
+    {"predicate": {"custom_model_data": 101}, "model": "tombs:item/blood_book"},
+    {"predicate": {"custom_model_data": 102}, "model": "tombs:item/gale_book"},
+    {"predicate": {"custom_model_data": 103}, "model": "tombs:item/void_book"},
+    {"predicate": {"custom_model_data": 104}, "model": "tombs:item/snow_book"},
+    {"predicate": {"custom_model_data": 105}, "model": "tombs:item/ember_book"},
+    {"predicate": {"custom_model_data": 106}, "model": "tombs:item/soul_book"},
+    {"predicate": {"custom_model_data": 107}, "model": "tombs:item/nature_book"}
+  ]
+}

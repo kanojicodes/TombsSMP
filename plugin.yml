@@ -1,0 +1,14 @@
+name: TombsSMP
+version: ${version}
+main: com.tombs.smp.TombsSMP
+api-version: '1.21'
+author: Kanoji
+description: Tombs SMP magic book powers, tombs, bosses and reroll events.
+commands:
+  tombs:
+    description: Tombs SMP commands
+    usage: /tombs <give|book|setcenter|event|tomb|reload|info>
+    permission: tombs.admin
+permissions:
+  tombs.admin:
+    default: op

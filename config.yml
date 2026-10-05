@@ -1,0 +1,38 @@
+cooldowns:
+  blood_chain: 18
+  blood_bank: 22
+  gale_windstep: 6
+  gale_momentum: 28
+  void_pocket: 12
+  void_consume: 24
+  snow_daggers: 9
+  snow_whiteout: 26
+  ember_ignite: 8
+  ember_overheat: 18
+  soul_beam: 10
+  soul_silence: 24
+  nature_thornfangs: 8
+  nature_garden: 26
+
+balance:
+  blood_chain_range: 4.0
+  blood_chain_duration_seconds: 10
+  blood_bank_max_hearts: 5.0
+  blood_bank_strength_amplifier: 2
+  blood_bank_duration_seconds: 5
+  soul_beam_damage: 3.0
+  frost_dagger_damage: 2.0
+  ember_stack_damage: 1.0
+  ember_max_stacks: 5
+  nature_thorn_damage: 1.5
+
+event-center:
+  world: ''
+  x: 0
+  y: 100
+  z: 0
+  yaw: 0
+
+resource-pack:
+  enabled: true
+  namespace: tombs
